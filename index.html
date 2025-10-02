@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To do list</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body class="bg-gray-100 p-6">
+    <div class="max-w-md mx-auto text-center justify-center rounded-[10px] bg-white p-6 mt-8 rounded shadow">
+        <h1>To do list</h1>
+        <div class="flex mb-4 mt-4 text-center justify-center">
+            <input type="text" class="w-[300px] border p-2 border-gray-300" id="todoInput"
+                placeholder="Enter a new task">
+            <button class="bg-green-400 text-white p-2" id="todoButton">Add Task</button>
+        </div>
+    </div>
+    <div class="max-w-md mx-auto text-center justify-center rounded-[10px] bg-white p-6 mt-8 rounded shadow">
+        <ul id="todoList">
+            <!-- <li class="flex justify-between items-center mb-2 p-2 border-b border-gray-300">
+                <i class="fa-regular ${isCompleted ? 'fa-square' : 'fa-square-check'}  text-black"
+                    onclick="toggleTodo()"></i>
+                <span>${todo.text}</span>
+                <div>
+                    <button class="bg-yellow-300 text-white py-1 px-4 rounded" onclick="editTodo()">edit</button>
+                    <button class="bg-red-500 text-white p-1 rounded" onclick="deleteTodo()">Remove</button>
+                </div>
+            </li> -->
+        </ul>
+    </div>
+    <script src="./app.js"></script>
+</body>
+
+</html>
